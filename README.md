@@ -23,7 +23,7 @@ I thrive at the intersection of **technology, innovation, and community impact**
 
 -  **Email:** [anda@andausman.com](mailto:anda@andausman.com)  
 -  **Website:** [andausman.com](https://andausman.com)  
--  **LinkedIn:** [linkedin.com/in/andausman](https://linkedin.com/in/anda-usman-ai)  
+-  **LinkedIn:** [linkedin.com/in/anda-usman-ai](https://linkedin.com/in/anda-usman-ai)  
 -  **Twitter:** [@andausman_](https://twitter.com/andausman_)  
 
 
