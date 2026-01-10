@@ -3,14 +3,7 @@
 - Loves building and growing products
 - Passionate about Applied AI
 
-I thrive at the intersection of **technology, innovation, and community impact**, driven by a mission to leverage AI for business and social transformation.  
-
-##  About Me  
- 
-- Developed an **ensemble career recommendation system** to guide  secondary school students based on their academic performance.  
-- Actively using**AI/ML** to unlock its transformative potential in **Business** and **social good**.
-- Currently building & shipping at  [AndaLabX](https://andalabx.com)
-- On a mission to help 1 million businesses adopt AI.
+I thrive at the intersection of **technology, innovation, and community impact**, driven by a mission to leverage technology for business and social transformation.  
 
 
 ##  Tech Stack  
