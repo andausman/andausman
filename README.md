@@ -1,6 +1,6 @@
 # Hi, I'm **Anda Usman**!  
 
-- Loves building and growing products
+- Loves engineering things to solve problems
 - Passionate about Applied AI
 
 I thrive at the intersection of **technology, innovation, and community impact**, driven by a mission to leverage technology for business and social transformation.  
@@ -16,12 +16,13 @@ I thrive at the intersection of **technology, innovation, and community impact**
 ##  Current Focus  
 
 - **AI for Business & Social Good**: Applying AI to solve societal challenges and drive business growth. 
-- **Centering African Data**: On a mission to curate, clean and centre 10 million African datasets by 2030 through [Datum Africa](https://datum.africa).
+- **Centring African Data**: On a mission to curate, clean and centre 10 million African datasets by 2035 through [Datum Africa](https://datum.africa).
+- **Research**: NLPs, Efficient LLMs, Intelligent Agents 
 
 
 ##  Get in Touch  
 
--  **Email:** [anda@andausman.com](mailto:anda@andausman.com)  
+-  **Email:** [anda@andalabx.com](mailto:anda@andalabx.com)  
 -  **Website:** [andausman.com](https://andausman.com)  
 -  **LinkedIn:** [linkedin.com/in/anda-usman-ai](https://linkedin.com/in/anda-usman-ai)  
 -  **Twitter:** [@andausman_](https://twitter.com/andausman_)  
