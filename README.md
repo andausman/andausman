@@ -1,30 +1,44 @@
-    _              _
-   / \   _ __   __| | __ _
-  / _ \ | '_ \ / _` |/ _` |
- / ___ \| | | | (_| | (_| |
-/_/   \_\_| |_|\__,_|\__,_|
+````markdown
+```text
+ █████╗ ███╗   ██╗██████╗  █████╗
+██╔══██╗████╗  ██║██╔══██╗██╔══██╗
+███████║██╔██╗ ██║██║  ██║███████║
+██╔══██║██║╚██╗██║██║  ██║██╔══██║
+██║  ██║██║ ╚████║██████╔╝██║  ██║
+╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝ ╚═╝  ╚═╝
+```
 
-```bash
-$ whoami
+```console
+anda@github:~$ whoami
 Applied AI Engineer & Researcher
 
-$ mission
-Building the infrastructure that makes intelligent systems
-reliable, efficient, and useful while researching efficient AI,
-agentic systems, AI infrastructure, and data.
+anda@github:~$ cat /etc/mission
 
-$ current_focus
-• AI Infrastructure
-• Agentic Systems
-• Efficient AI
-• Reliable AI
-• Data Infrastructure
-• Open Data
+Building the infrastructure behind reliable,
+efficient, and useful intelligent systems.
 
-$ connect
-🌐 Website      https://andausman.com
-🤖 Chat with AI https://andausman.com
-💼 LinkedIn     https://linkedin.com/in/anda-usman-ai
+anda@github:~$ cat /etc/interests
+
+Applied AI
+Agentic Systems
+AI Infrastructure
+Efficient AI
+Reliable AI Systems
+Data Infrastructure
+Open Data
+
+anda@github:~$ ls ~/building
+
+📦 AgentMetrics   https://github.com/andalabx/agentmetrics
+🌍 Datum Africa   https://datum.africa
+🔥 Ember          https://github.com/andalabx/ember
+
+anda@github:~$ cat ~/.contacts
+
+🌐 Website       https://andausman.com
+🤖 Chat with AI  https://andausman.com/chat
+💼 LinkedIn      https://linkedin.com/in/anda-usman-ai
 𝕏  X            https://x.com/andausman_
-✉️ Email        anda@andausman.com
+✉️ Email         anda@andausman.com
 ```
+````
