@@ -1,12 +1,14 @@
-
+````markdown
+```text
  █████╗ ███╗   ██╗██████╗  █████╗
 ██╔══██╗████╗  ██║██╔══██╗██╔══██╗
 ███████║██╔██╗ ██║██║  ██║███████║
 ██╔══██║██║╚██╗██║██║  ██║██╔══██║
 ██║  ██║██║ ╚████║██████╔╝██║  ██║
 ╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝ ╚═╝  ╚═╝
+```
 
-
+```console
 anda@github:~$ whoami
 Applied AI Engineer & Researcher
 
@@ -17,11 +19,11 @@ efficient, and useful intelligent systems.
 
 anda@github:~$ cat /etc/interests
 
-- Applied AI
-- Agentic Systems
-- AI Infrastructure
-- Efficient Intelligence
-- Open Data
+Applied AI
+Agentic Systems
+AI Infrastructure
+Efficient Intelligence
+Open Data
 
 anda@github:~$ ls ~/building
 
@@ -36,4 +38,5 @@ anda@github:~$ cat ~/.contacts
 💼 LinkedIn      https://linkedin.com/in/anda-usman-ai
 𝕏  X            https://x.com/andausman_
 ✉️ Email         anda@andalabx.com
-
+```
+````
