@@ -1,31 +1,30 @@
-# Hi, I'm **Anda Usman**!  
+    _              _
+   / \   _ __   __| | __ _
+  / _ \ | '_ \ / _` |/ _` |
+ / ___ \| | | | (_| | (_| |
+/_/   \_\_| |_|\__,_|\__,_|
 
-- Loves engineering things to solve problems
-- Passionate about Applied AI
+```bash
+$ whoami
+Applied AI Engineer & Researcher
 
-I thrive at the intersection of **technology, innovation, and community impact**, driven by a mission to leverage technology for business and social transformation.  
+$ mission
+Building the infrastructure that makes intelligent systems
+reliable, efficient, and useful while researching efficient AI,
+agentic systems, AI infrastructure, and data.
 
+$ current_focus
+• AI Infrastructure
+• Agentic Systems
+• Efficient AI
+• Reliable AI
+• Data Infrastructure
+• Open Data
 
-##  Tech Stack  
-
-- **Languages:** Python, JavaScript
-- **Frameworks:** Django, NodeJS, React/NextJS, Handlebars.js
-- **Databases:** PostgreSQL,  
-
-
-##  Current Focus  
-
-- **AI for Business & Social Good**: Applying AI to solve societal challenges and drive business growth. 
-- **Centring African Data**: On a mission to curate, clean and centre 10 million African datasets by 2035 through [Datum Africa](https://datum.africa).
-- **Research**: NLPs, Efficient LLMs, Intelligent Agents 
-
-
-##  Get in Touch  
-
--  **Email:** [anda@andalabx.com](mailto:anda@andalabx.com)  
--  **Website:** [andausman.com](https://andausman.com)  
--  **LinkedIn:** [linkedin.com/in/anda-usman-ai](https://linkedin.com/in/anda-usman-ai)  
--  **Twitter:** [@andausman_](https://twitter.com/andausman_)  
-
-
-Thanks for stopping by! Let’s connect and build impactful solutions together. 
+$ connect
+🌐 Website      https://andausman.com
+🤖 Chat with AI https://andausman.com
+💼 LinkedIn     https://linkedin.com/in/anda-usman-ai
+𝕏  X            https://x.com/andausman_
+✉️ Email        anda@andausman.com
+```
