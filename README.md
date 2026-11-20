@@ -10,7 +10,7 @@
 
 ```console
 anda@github:~$ whoami
-Artificial Intelligence Engineer & Researcher
+AI Engineer & Researcher
 
 anda@github:~$ cat /etc/interests
 
