@@ -10,15 +10,15 @@
 
 ```console
 anda@github:~$ whoami
-Applied AI Engineer & Researcher
+Artificial Intelligence Engineer & Researcher
 
 anda@github:~$ cat /etc/interests
 
-- Applied AI
-- Agentic Systems
-- AI Infrastructure
 - Efficient Intelligence
-- Open Data
+- AI Agents
+- AI Infrastructure
+- RL
+- Data
 
 anda@github:~$ ls ~/building
 
