@@ -17,8 +17,12 @@ anda@github:~$ cat /etc/interests
 - Efficient Intelligence
 - AI Agents
 - AI Infrastructure
-- RL
 - Data
+- RL
+- RSI
+- ASI/AGI
+- AI Safety
+
 
 anda@github:~$ ls ~/building
 
