@@ -22,6 +22,12 @@ anda@github:~$ cat /etc/interests
 - RSI
 - ASI/AGI
 - AI Safety
+- Hardware
+- Robots
+- Humanoids
+- Books
+- Movies
+- Philosophy
 
 
 anda@github:~$ ls ~/building
